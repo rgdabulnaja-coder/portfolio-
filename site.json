@@ -1,0 +1,290 @@
+{
+  "meta": {
+    "title": {
+      "en": "Raghad Abulnaja — Graphic Designer",
+      "ar": "رغد أبو النجا — مصمّمة جرافيك"
+    },
+    "desc": {
+      "en": "Portfolio of Raghad Abulnaja, a graphic designer in Jeddah working in branding, packaging and visual communication.",
+      "ar": "معرض أعمال رغد أبو النجا، مصمّمة جرافيك في جدة، في الهوية البصرية والتغليف والتواصل البصري."
+    }
+  },
+  "ui": {
+    "skip": {
+      "en": "Skip to content",
+      "ar": "تخطَّ إلى المحتوى"
+    },
+    "menu": {
+      "en": "Menu",
+      "ar": "القائمة"
+    },
+    "lang": {
+      "en": "العربية",
+      "ar": "English"
+    },
+    "home": {
+      "en": "Home",
+      "ar": "الرئيسية"
+    },
+    "close": {
+      "en": "Close",
+      "ar": "إغلاق"
+    },
+    "prev": {
+      "en": "Previous project",
+      "ar": "المشروع السابق"
+    },
+    "next": {
+      "en": "Next project",
+      "ar": "المشروع التالي"
+    },
+    "top": {
+      "en": "Back to top",
+      "ar": "العودة للأعلى"
+    },
+    "all": {
+      "en": "All",
+      "ar": "الكل"
+    },
+    "tools": {
+      "en": "Tools",
+      "ar": "الأدوات"
+    },
+    "view": {
+      "en": "View project",
+      "ar": "عرض المشروع"
+    },
+    "rights": {
+      "en": "All rights reserved.",
+      "ar": "جميع الحقوق محفوظة."
+    },
+    "filters": {
+      "en": "Filter projects",
+      "ar": "تصفية المشاريع"
+    }
+  },
+  "types": {
+    "client": {
+      "en": "Client work",
+      "ar": "عمل لعميل"
+    },
+    "personal": {
+      "en": "Personal project",
+      "ar": "مشروع شخصي"
+    },
+    "concept": {
+      "en": "Concept project",
+      "ar": "مشروع تصوّري"
+    },
+    "case-study": {
+      "en": "Case study",
+      "ar": "دراسة حالة"
+    },
+    "academic": {
+      "en": "Academic project",
+      "ar": "مشروع أكاديمي"
+    },
+    "personal-concept": {
+      "en": "Personal concept project",
+      "ar": "مشروع تصوري شخصي"
+    },
+    "own-brand": {
+      "en": "Own brand project",
+      "ar": "مشروع لعلامتي الخاصة"
+    }
+  },
+  "nav": {
+    "work": {
+      "en": "Selected Works",
+      "ar": "أعمال مختارة"
+    },
+    "about": {
+      "en": "About",
+      "ar": "نبذة"
+    },
+    "contact": {
+      "en": "Contact",
+      "ar": "تواصل"
+    }
+  },
+  "hero": {
+    "kicker": {
+      "en": "Graphic Designer · Jeddah",
+      "ar": "مصمّمة جرافيك · جدة"
+    },
+    "name": {
+      "en": "Raghad Abulnaja",
+      "ar": "رغد أبو النجا"
+    },
+    "intro": {
+      "en": "Brand identities, packaging and print, designed to say a lot with a little.",
+      "ar": "هويات بصرية وتغليف ومطبوعات، تقول الكثير بأقل التفاصيل."
+    },
+    "cta": {
+      "en": "Explore My Work",
+      "ar": "تصفّح أعمالي"
+    }
+  },
+  "work": {
+    "title": {
+      "en": "Selected Works",
+      "ar": "أعمال مختارة"
+    },
+    "sub": {
+      "en": "A selection of identity, packaging and print projects.",
+      "ar": "مجموعة من مشاريع الهوية البصرية والتغليف والمطبوعات."
+    }
+  },
+  "about": {
+    "title": {
+      "en": "About",
+      "ar": "نبذة عني"
+    },
+    "text": [
+      {
+        "en": "I’m a multidisciplinary designer with a background in graphic and product design, based in Jeddah. I’ve worked as a freelance graphic designer since 2023, and I care about creating designs that bring together idea, function and beauty.",
+        "ar": "أنا مصممة متعددة التخصصات، لدي خلفية في التصميم الجرافيكي وتصميم المنتجات، وأقيم في جدة. أعمل كمصممة جرافيك مستقلة منذ عام 2023، وأهتم بابتكار تصاميم تجمع بين الفكرة والوظيفة والجمال."
+      },
+      {
+        "en": "Before that, I designed jewelry and accessories at SAN International Co., working with production teams and factories to move concepts through prototypes and keeping design approvals organised.",
+        "ar": "سبق لي العمل في مجال تصميم المجوهرات والإكسسوارات لدى شركة SAN International، حيث تعاونت مع فرق الإنتاج والمصانع على تطوير النماذج الأولية ومتابعة اعتماد التصاميم."
+      }
+    ],
+    "expTitle": {
+      "en": "Experience",
+      "ar": "الخبرة"
+    },
+    "exp": [
+      {
+        "role": {
+          "en": "Freelance Graphic Designer",
+          "ar": "مصمّمة جرافيك مستقلة"
+        },
+        "org": {
+          "en": "Self-employed",
+          "ar": "عمل حر"
+        },
+        "years": {
+          "en": "2023 – Present",
+          "ar": "2023 – الآن"
+        },
+        "text": {
+          "en": "Social media content, posters, branding materials and advertising designs for clients, using Illustrator, Photoshop and CorelDRAW.",
+          "ar": "محتوى لوسائل التواصل الاجتماعي وملصقات ومواد هوية وتصاميم إعلانية للعملاء، باستخدام Illustrator وPhotoshop وCorelDRAW."
+        }
+      },
+      {
+        "role": {
+          "en": "Accessories & Jewelry Designer",
+          "ar": "مصمّمة إكسسوارات ومجوهرات"
+        },
+        "org": {
+          "en": "SAN International Co., Jeddah",
+          "ar": "SAN International Co.، جدة"
+        },
+        "years": {
+          "en": "2019 – 2022",
+          "ar": "2019 – 2022"
+        },
+        "text": {
+          "en": "Jewelry and accessories concepts informed by market trends; prototypes coordinated with clients, production teams and factories; approvals and revisions documented in English reports and Excel tracking sheets.",
+          "ar": "تطوير أفكار وتصاميم للمجوهرات والإكسسوارات بما يتناسب مع اتجاهات السوق، والتنسيق مع العملاء وفرق الإنتاج والمصانع لمتابعة النماذج الأولية، وتوثيق الاعتمادات والتعديلات باستخدام التقارير باللغة الإنجليزية وجداول Excel."
+        }
+      }
+    ],
+    "eduTitle": {
+      "en": "Education",
+      "ar": "التعليم"
+    },
+    "edu": [
+      {
+        "role": {
+          "en": "Master’s Degree in Digital Marketing",
+          "ar": "ماجستير في التسويق الرقمي"
+        },
+        "org": {
+          "en": "Midocean University",
+          "ar": "Midocean University"
+        },
+        "years": {
+          "en": "Completed, October 2026",
+          "ar": "أُتمّت في أكتوبر 2026"
+        }
+      },
+      {
+        "role": {
+          "en": "Bachelor’s Degree in Product Design",
+          "ar": "بكالوريوس في تصميم المنتجات"
+        },
+        "org": {
+          "en": "Effat University, Jeddah",
+          "ar": "جامعة عفت، جدة"
+        },
+        "years": {
+          "en": "2014 – 2019",
+          "ar": "2014 – 2019"
+        }
+      }
+    ],
+    "skillsTitle": {
+      "en": "Tools & Strengths",
+      "ar": "الأدوات ونقاط القوة"
+    },
+    "tools": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Adobe Premiere",
+      "CorelDRAW",
+      "SketchUp",
+      "SolidWorks"
+    ],
+    "strengths": [
+      {
+        "en": "Time management",
+        "ar": "إدارة الوقت"
+      },
+      {
+        "en": "Attention to detail",
+        "ar": "الاهتمام بالتفاصيل"
+      },
+      {
+        "en": "Problem solving",
+        "ar": "حل المشكلات"
+      },
+      {
+        "en": "Adaptability",
+        "ar": "المرونة"
+      }
+    ],
+    "langs": {
+      "en": "Arabic · English",
+      "ar": "العربية · الإنجليزية"
+    },
+    "langTitle": {
+      "en": "Languages",
+      "ar": "اللغات"
+    }
+  },
+  "contact_ui": {
+    "title": {
+      "en": "Let’s work together",
+      "ar": "لنعمل معًا"
+    },
+    "sub": {
+      "en": "For projects, collaborations or opportunities, reach out through any of these.",
+      "ar": "للمشاريع أو التعاون أو الفرص، تواصل معي عبر أي من الوسائل التالية."
+    },
+    "email": {
+      "en": "Email me",
+      "ar": "راسلني بالبريد"
+    },
+    "whatsapp": {
+      "en": "WhatsApp",
+      "ar": "واتساب"
+    },
+    "linkedin": {
+      "en": "LinkedIn",
+      "ar": "لينكدإن"
+    }
+  }
+}

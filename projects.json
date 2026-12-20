@@ -1,0 +1,252 @@
+{
+  "categories": [
+    {
+      "id": "brand",
+      "section": true,
+      "name": {
+        "en": "Brand Identities",
+        "ar": "الهويات البصرية"
+      }
+    },
+    {
+      "id": "packaging",
+      "section": true,
+      "name": {
+        "en": "Packaging",
+        "ar": "التغليف"
+      }
+    },
+    {
+      "id": "print",
+      "section": true,
+      "name": {
+        "en": "Print & Illustration",
+        "ar": "المطبوعات والرسوم"
+      }
+    },
+    {
+      "id": "web",
+      "section": true,
+      "name": {
+        "en": "Websites & Digital Experiences",
+        "ar": "المواقع والتجارب الرقمية"
+      }
+    },
+    {
+      "id": "ads",
+      "section": true,
+      "name": {
+        "en": "Advertising & Campaigns",
+        "ar": "الإعلانات والحملات"
+      }
+    },
+    {
+      "id": "social",
+      "section": true,
+      "name": {
+        "en": "Social Media Designs",
+        "ar": "تصاميم وسائل التواصل"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "sikka",
+      "visible": true,
+      "type": "case-study",
+      "categories": [
+        "brand"
+      ],
+      "cover": 1,
+      "wide": true,
+      "title": {
+        "en": "Sikka",
+        "ar": "Sikka"
+      },
+      "subtitle": {
+        "en": "Specialty coffee, Jeddah",
+        "ar": "قهوة مختصة، جدة"
+      },
+      "description": {
+        "en": "A brand identity case study for a specialty coffee brand from Jeddah, with an Arabic wordmark and applications across cups, packaging, uniform and storefront.",
+        "ar": "دراسة حالة لهوية بصرية لعلامة قهوة مختصة من جدة، بشعار عربي وتطبيقات على الأكواب والتغليف والزي والواجهة."
+      },
+      "tools": [],
+      "images": [
+        "assets/img/sikka/1.jpg",
+        "assets/img/sikka/2.jpg"
+      ],
+      "featured": true
+    },
+    {
+      "id": "butter-club",
+      "visible": true,
+      "type": "unconfirmed",
+      "categories": [
+        "brand",
+        "packaging"
+      ],
+      "cover": 0,
+      "title": {
+        "en": "The Butter Club",
+        "ar": "The Butter Club"
+      },
+      "subtitle": {
+        "en": "Brand Identity & Packaging Design",
+        "ar": "هوية بصرية وتصميم تغليف"
+      },
+      "description": {
+        "en": "Brand identity and packaging design for a skincare brand, built on a sunlit yellow palette, playful lettering and the line “Let your skin join the club”.",
+        "ar": "تصميم هوية بصرية وتغليف لعلامة عناية بالبشرة، بلوحة ألوان صفراء مشرقة وخط مرح وعبارة «Let your skin join the club»."
+      },
+      "tools": [],
+      "images": [
+        "assets/img/butter-club/1.jpg",
+        "assets/img/butter-club/2.jpg"
+      ],
+      "featured": true
+    },
+    {
+      "id": "alyners",
+      "visible": true,
+      "type": "own-brand",
+      "categories": [
+        "brand"
+      ],
+      "cover": 0,
+      "wide": true,
+      "title": {
+        "en": "Alyners",
+        "ar": "Alyners"
+      },
+      "subtitle": {
+        "en": "Stationery kit",
+        "ar": "طقم قرطاسية"
+      },
+      "description": {
+        "en": "A ten-piece stationery kit: letterhead, envelope, card holder, folder, notebook, pen, ID card, lanyard, packaging box and thank-you card.",
+        "ar": "طقم قرطاسية من عشر قطع: ورق رسمي، مغلف، حافظة بطاقات، مجلد، دفتر، قلم، بطاقة تعريف، حبل تعليق، علبة تغليف وبطاقة شكر."
+      },
+      "tools": [],
+      "images": [
+        "assets/img/alyners/1.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sailing-federation",
+      "visible": true,
+      "type": "unconfirmed",
+      "categories": [
+        "brand",
+        "print"
+      ],
+      "cover": 1,
+      "title": {
+        "en": "Saudi Sailing Federation",
+        "ar": "الاتحاد السعودي للملاحة الشراعية"
+      },
+      "subtitle": {
+        "en": "Brand Identity & Print Design",
+        "ar": "هوية بصرية وتصميم مطبوعات"
+      },
+      "description": {
+        "en": "Letterhead and license cards with holders, in a bilingual Arabic and English layout.",
+        "ar": "ورق رسمي وبطاقات رخص مع حافظاتها، بتصميم ثنائي اللغة عربي وإنجليزي."
+      },
+      "tools": [],
+      "images": [
+        "assets/img/sailing-federation/1.jpg",
+        "assets/img/sailing-federation/2.jpg"
+      ],
+      "alt": {
+        "en": "الاتحاد السعودي للملاحة الشراعية",
+        "ar": "Saudi Sailing Federation"
+      },
+      "featured": false
+    },
+    {
+      "id": "crust",
+      "visible": true,
+      "type": "personal",
+      "categories": [
+        "brand"
+      ],
+      "cover": 0,
+      "title": {
+        "en": "CRUST",
+        "ar": "CRUST"
+      },
+      "subtitle": {
+        "en": "Brand identity",
+        "ar": "هوية بصرية"
+      },
+      "description": {
+        "en": "A personal brand identity project: logo, colour palette, shapes and typography, built around a bitten-crust form.",
+        "ar": "مشروع شخصي لهوية بصرية: شعار ولوحة ألوان وأشكال وخطوط، يقوم على شكل القشرة المقضومة."
+      },
+      "tools": [],
+      "images": [
+        "assets/img/crust/2.jpg",
+        "assets/img/crust/1.jpg",
+        "assets/img/crust/3.jpg",
+        "assets/img/crust/4.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "brew92",
+      "visible": true,
+      "type": "personal-concept",
+      "categories": [
+        "packaging"
+      ],
+      "cover": 0,
+      "title": {
+        "en": "Brew92",
+        "ar": "Brew92"
+      },
+      "subtitle": {
+        "en": "Jeddah-inspired coffee cup",
+        "ar": "كوب قهوة مستوحى من جدة"
+      },
+      "description": {
+        "en": "A self-initiated, speculative concept for a coffee cup inspired by Jeddah, with an illustrated historic streetscape. Not commissioned by Brew92.",
+        "ar": "فكرة تصميم ذاتية المبادرة لكوب قهوة مستوحى من جدة، برسم لمشهد شارع تاريخي. المشروع غير مُكلَّف من Brew92."
+      },
+      "tools": [],
+      "images": [
+        "assets/img/brew92/1.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kache",
+      "visible": true,
+      "type": "personal",
+      "categories": [
+        "packaging",
+        "print"
+      ],
+      "cover": 0,
+      "title": {
+        "en": "KACHE Playing Cards",
+        "ar": "أوراق لعب KACHE"
+      },
+      "subtitle": {
+        "en": "Circus-themed deck",
+        "ar": "مجموعة بطابع السيرك"
+      },
+      "description": {
+        "en": "A circus-themed playing card deck with box design and illustrated court cards.",
+        "ar": "مجموعة أوراق لعب بطابع السيرك، مع تصميم العلبة وأوراق لعب بتصاميم ورسومات مستوحاة من أجواء السيرك."
+      },
+      "tools": [],
+      "images": [
+        "assets/img/kache-playing-cards/1.jpg",
+        "assets/img/kache-playing-cards/2.jpg"
+      ],
+      "featured": true
+    }
+  ]
+}

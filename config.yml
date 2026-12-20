@@ -1,0 +1,61 @@
+# Decap CMS (free, open source). Replace YOUR-GITHUB-USER/YOUR-REPO below. See README.md for login setup.
+backend:
+  name: github
+  repo: YOUR-GITHUB-USER/YOUR-REPO
+  branch: main
+local_backend: true
+media_folder: "assets/img/uploads"
+public_folder: "assets/img/uploads"
+collections:
+  - name: content
+    label: Portfolio
+    files:
+      - name: projects
+        label: Projects & Categories
+        file: data/projects.json
+        fields:
+          - label: Categories
+            name: categories
+            widget: list
+            summary: "{{fields.name.en}}"
+            fields:
+              - {label: "ID (lowercase, no spaces)", name: id, widget: string}
+              - {label: "Show as its own section when it has projects", name: section, widget: boolean, default: true}
+              - label: Name
+                name: name
+                widget: object
+                fields: [{label: English, name: en, widget: string}, {label: Arabic, name: ar, widget: string}]
+          - label: Projects (drag to reorder)
+            name: projects
+            widget: list
+            summary: "{{fields.title.en}}"
+            fields:
+              - {label: "ID (lowercase, no spaces)", name: id, widget: string}
+              - {label: Visible, name: visible, widget: boolean, default: true}
+              - {label: "Show in Selected Works", name: featured, widget: boolean, default: false, required: false}
+              - {label: "Type", name: type, widget: select, default: unconfirmed, options: [unconfirmed, case-study, personal, personal-concept, own-brand, concept, academic, client], hint: "'unconfirmed' shows no label on the site"}
+              - {label: Categories, name: categories, widget: relation, multiple: true, collection: content, file: projects, search_fields: ["categories.*.name.en"], display_fields: ["categories.*.name.en"], value_field: "categories.*.id"}
+              - {label: "Cover image number (0 = first)", name: cover, widget: number, default: 0, value_type: int, required: false}
+              - {label: "Wide card on the grid", name: wide, widget: boolean, default: false, required: false}
+              - label: Title
+                name: title
+                widget: object
+                fields: [{label: English, name: en, widget: string}, {label: Arabic, name: ar, widget: string}]
+              - label: Subtitle
+                name: subtitle
+                widget: object
+                required: false
+                fields: [{label: English, name: en, widget: string, required: false}, {label: Arabic, name: ar, widget: string, required: false}]
+              - label: Description
+                name: description
+                widget: object
+                fields: [{label: English, name: en, widget: text}, {label: Arabic, name: ar, widget: text}]
+              - {label: Tools used, name: tools, widget: list, required: false, default: []}
+              - {label: Images (first = main; drag to reorder), name: images, widget: list, field: {label: Image, name: image, widget: image}}
+      - name: contact
+        label: Contact links
+        file: data/contact.json
+        fields:
+          - {label: Email, name: email, widget: string}
+          - {label: "WhatsApp number (digits only, with country code)", name: whatsapp, widget: string}
+          - {label: "LinkedIn URL (empty = button hidden)", name: linkedin, widget: string, required: false}

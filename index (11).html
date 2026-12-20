@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raghad Abulnaja — Graphic Designer</title>
+<meta name="description" content="Portfolio of Raghad Abulnaja, a graphic designer in Jeddah working in branding, packaging and visual communication.">
+<meta name="theme-color" content="#F5F0E7">
+<meta property="og:title" content="Raghad Abulnaja — Graphic Designer">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo/logo.png">
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raghad Abulnaja","jobTitle":"Graphic Designer","address":{"@type":"PostalAddress","addressLocality":"Jeddah","addressCountry":"SA"}}</script>
+</head>
+<body id="top">
+<a class="skip" href="#works" data-i="ui.skip">Skip to content</a>
+<header class="hdr">
+  <a class="logo" href="#top" id="logoH"><img src="assets/logo/logo.png" alt="Raghad Abulnaja — Graphic Designer" onerror="this.parentNode.classList.add('nologo')"><span class="lf">Raghad Abulnaja</span></a>
+  <nav id="nav" aria-label="Main"><ul id="navList"></ul></nav>
+  <div class="tools">
+    <button class="lang" id="langBtn" type="button"></button>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<noscript><p style="padding:96px 24px;font-family:sans-serif">Raghad Abulnaja — Graphic Designer, Jeddah. Please enable JavaScript to view this portfolio. Email: rgd.abulnaja@gmail.com</p></noscript>
+<main>
+<section class="hero" id="hero">
+  <div class="hero-txt">
+    <p class="kicker" data-i="hero.kicker"></p>
+    <h1 data-i="hero.name"></h1>
+    <p class="lead" data-i="hero.intro"></p>
+    <a class="btn" href="#works"><span data-i="hero.cta"></span><i class="arr" aria-hidden="true">→</i></a>
+  </div>
+</section>
+
+<section class="sec" id="works">
+  <div class="head reveal"><h2 data-i="work.title"></h2><p data-i="work.sub"></p></div>
+  <div class="feats" id="feats"></div>
+</section>
+
+<section class="sec chipsec" id="chipsec"><div class="chips reveal" id="chips" role="group"></div></section>
+
+<div id="catSections"></div>
+
+<section class="sec about" id="about">
+  <div class="head reveal"><h2 data-i="about.title"></h2></div>
+  <div class="about-grid">
+    <div class="about-txt reveal" id="aboutTxt"></div>
+    <div class="about-side reveal" id="aboutSide"></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="head reveal"><h2 data-i="contact_ui.title"></h2><p data-i="contact_ui.sub"></p></div>
+  <div class="cbtns reveal" id="cbtns"></div>
+</section>
+</main>
+
+<footer class="ftr">
+  <a class="logo" href="#top"><img src="assets/logo/logo-light.png" alt="Raghad Abulnaja — Graphic Designer" onerror="this.parentNode.classList.add('nologo')"><span class="lf">Raghad Abulnaja</span></a>
+  <p><span id="yr"></span> Raghad Abulnaja · <span data-i="ui.rights"></span></p>
+</footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovT" hidden>
+  <button class="x" id="ovClose" type="button"></button>
+  <div class="ov-in">
+    <div class="ov-media"><div class="ov-main"><img id="ovImg" alt=""></div><div class="thumbs" id="thumbs"></div></div>
+    <div class="ov-info"><p class="kicker" id="ovCat"></p><h3 id="ovT"></h3><p class="sub" id="ovSub"></p><p id="ovDesc"></p><dl id="ovMeta"></dl>
+      <div class="pn"><button type="button" id="ovPrev"><i class="arr">←</i><span></span></button><span id="ovCount"></span><button type="button" id="ovNext"><span></span><i class="arr">→</i></button></div></div>
+  </div>
+</div>
+
+<button class="top" id="topBtn" type="button" hidden><span aria-hidden="true">↑</span></button>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
